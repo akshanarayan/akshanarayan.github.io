@@ -1,142 +1,434 @@
-<!DOCTYPE html><html><head>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-162159372-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aksha Srivastava</title>
+<meta name="description" content="I’m Aksha Srivastava. I spend my days closing the gap between what AI can do and what people need.">
+<link rel="canonical" href="https://akshasrivastava.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#F3F1EC">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://akshasrivastava.com/">
+<meta property="og:title" content="Aksha Srivastava">
+<meta property="og:description" content="I’m Aksha Srivastava. I spend my days closing the gap between what AI can do and what people need.">
+<meta property="og:image" content="https://akshasrivastava.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&text=SARY%C5%8C%20AKH&display=swap" rel="stylesheet">
+<style>
+/* Honey and rust: rust fruit and full stop, honey-gold labels, off-white paper */
+:root{--paper:#F3F1EC;--ink:#221E1C;--muted:#6E675F;--rubric:#8E5B0E;--rule:#DDD8CF;--sage:#AFC3A2;--sage-deep:#83A076;--fruit:#B23A1F;--fruit-hi:#C9482B;--shine:#F4D3C6;--dot:var(--fruit)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--paper);scroll-behavior:smooth}
+body{font-family:"Newsreader",Georgia,serif;color:var(--ink);font-size:21px;line-height:1.58;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+.page{max-width:1080px;margin:0 auto;padding:36px 48px 120px;position:relative}
+/* keep at least 130px left of the text, so the margin vine has room on mid-size windows */
+.page{padding-left:max(48px,min(130px,calc(130px - (100vw - 1080px) / 2)))}
+.top{display:flex;justify-content:space-between;align-items:baseline;font:400 12px/1 "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--muted);border-bottom:1px solid var(--rule);padding-bottom:14px;position:relative;z-index:3}
+.top nav a{text-decoration:none;margin-left:26px}
+.top nav a:hover{color:var(--rubric)}
+.top nav a span{color:var(--rubric);margin-right:6px}
 
-  gtag('config', 'UA-162159372-1');
+/* hero */
+.hero{display:grid;grid-template-columns:360px 1fr;column-gap:20px;border-bottom:1.5px solid var(--ink);position:relative}
+.hero-text{padding:150px 0 64px;position:relative;z-index:2}
+.wordmark{font-weight:250;font-size:156px;line-height:.82;letter-spacing:-.04em;font-variation-settings:"opsz" 72}
+.wordmark span{color:var(--dot)}
+.hello{font-size:21px;line-height:1.5;margin-top:30px;max-width:340px}
+.tree-wrap{position:relative;align-self:end;margin-top:40px}
+.tree{display:block;width:100%;height:auto;overflow:visible}
+.tree .ln{fill:none;stroke:var(--ink);stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
+.tree .trunk{stroke-width:2.5}
+.tree .twig{stroke-width:1.6}
+.lf{fill:var(--leaf-fill,var(--paper));stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round;transition:fill .35s ease}
+.rib{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-linecap:round}
+.leafg,.fruitg{transform-box:fill-box;transform-origin:50% 100%}
+.leafin{transform-box:fill-box;transform-origin:center;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.leafin.new{--leaf-fill:var(--sage);cursor:pointer;pointer-events:bounding-box;outline:none}
+.leafin.hl{--leaf-fill:var(--sage-deep);transform:scale(1.35)}
+.fruit{cursor:pointer}
+.fruit .swing{transform-box:fill-box;transform-origin:50% 0}
+/* idle sway: one fruit stirs every few seconds, like a breeze, so they read as clickable */
+.fruit .swing{animation:breeze 12s ease-in-out var(--wd,3.4s) infinite}
+.fruit[data-f="f2"]{--wd:7.4s}
+.fruit[data-f="f3"]{--wd:11.4s}
+@keyframes breeze{0%{transform:rotate(0)}3%{transform:rotate(7deg)}7%{transform:rotate(-5deg)}11%{transform:rotate(2.5deg)}15%,100%{transform:rotate(0)}}
+.fruit .fr{fill:var(--fruit);stroke:var(--ink);stroke-width:1.7;transition:fill .25s}
+.fruit .shine{fill:none;stroke:var(--shine);stroke-width:2.2;stroke-linecap:round}
+.fruit:hover .swing,.fruit.on .swing{animation:swing 1.1s ease-in-out}
+.fruit:hover .fr,.fruit.on .fr{fill:var(--fruit-hi)}
+@keyframes swing{0%{transform:rotate(0)}25%{transform:rotate(9deg)}55%{transform:rotate(-6deg)}80%{transform:rotate(3deg)}100%{transform:rotate(0)}}
+.grow .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s cubic-bezier(.55,.1,.3,1) var(--d,0s) forwards}
+.grow .leafg{animation:pop .55s cubic-bezier(.3,1.5,.5,1) var(--d,1.6s) both}
+.grow .fruitg{animation:drop .7s cubic-bezier(.3,1.6,.5,1) var(--d,2.4s) both}
+.grow .ftag{animation:fade .6s ease var(--d,2.8s) both}
+.grow .key{animation:fade .8s ease 2.9s both}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-20deg)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translateY(-14px) scale(.4)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.ftag{position:absolute;font:500 12px/1 "IBM Plex Mono",monospace;color:var(--rubric);pointer-events:none;z-index:2}
+.ftag.on{text-decoration:underline}
+.key{position:absolute;right:0;bottom:36px;width:auto;font-size:16px;line-height:1.5;z-index:2}
+.key ul{list-style:none}
+.key a{display:inline-block;font-style:italic;text-decoration:none;padding:3px 0;border-bottom:1px solid transparent}
+.key a b{font:500 11px/1 "IBM Plex Mono",monospace;font-style:normal;color:var(--rubric);margin-right:8px}
+.key a:hover,.key a.on{color:var(--rubric);border-bottom-color:var(--rubric)}
+.key a:focus-visible{outline:2px solid var(--rubric);outline-offset:3px}
+.brand{font-family:"Cormorant Garamond",serif;font-style:normal;font-weight:500;font-size:.92em;letter-spacing:.08em}
+.key p{font-size:13.5px;color:var(--muted);margin-top:10px;font-style:italic;line-height:1.4}
+.leaftip{position:absolute;transform:translate(-50%,calc(-100% - 4px));background:var(--paper);padding:3px 8px 4px;font:italic 400 18px/1.2 "Newsreader",serif;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .2s ease,transform .25s ease;z-index:3;border-bottom:1.5px solid var(--sage-deep)}
+.leaftip b{display:block;font:500 10px/1.6 "IBM Plex Mono",monospace;font-style:normal;color:var(--rubric);letter-spacing:.12em;text-transform:uppercase}
+.leaftip.show{opacity:1;transform:translate(-50%,calc(-100% - 12px))}
+.leaftip.side{transform:translate(2px,-50%)}
+.leaftip.side.show{transform:translate(12px,-50%)}
+.tree-art{position:relative}
+
+/* body, from Marginalia */
+.row{display:grid;grid-template-columns:minmax(0,640px) 250px;column-gap:72px}
+.body{padding-top:88px}
+.body p{margin-bottom:1.05em}
+.dropcap::first-letter{float:left;font-size:96px;line-height:.78;padding:10px 12px 0 0;color:var(--rubric);font-weight:300}
+sup{font:500 11px/0 "IBM Plex Mono",monospace;color:var(--rubric);margin-left:2px;vertical-align:.7em}
+.note{font-size:15.5px;line-height:1.45;color:var(--muted);font-style:italic;padding-top:8px;align-self:start;margin-top:4px;border-top:1px solid var(--rule)}
+.note{text-wrap:pretty}
+.note.end{align-self:end;margin-bottom:40px}
+.note b{font:500 11px/1 "IBM Plex Mono",monospace;font-style:normal;color:var(--rubric);margin-right:8px}
+h2{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--rubric);margin:104px 0 28px;display:flex;gap:14px;align-items:center;scroll-margin-top:32px}
+h2::after{content:"";flex:1;height:1px;background:var(--rule)}
+h2 .dot{width:11px;height:11px;border-radius:50%;background:var(--rubric);border:1.5px solid var(--ink);flex:none}
+.row p{margin-bottom:1.05em;text-wrap:pretty}
+.contents{list-style:none}
+.work-lede{margin-bottom:10px}
+.contents li.group{display:block;padding:30px 0 4px;border-bottom:0;font:500 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.contents li.group:first-child{padding-top:14px}
+.contents li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-bottom:1px solid var(--rule)}
+.contents .num{font:400 13px/1.9 "IBM Plex Mono",monospace;color:var(--rubric)}
+.contents .line{display:flex;align-items:baseline;gap:10px}
+.contents .wt{font-size:28px;font-weight:400;letter-spacing:-.01em;white-space:nowrap}
+.contents .what{font-size:19px;margin-top:6px}
+.contents .credit{font:400 12px/1.5 "IBM Plex Mono",monospace;color:var(--muted);margin-top:10px;letter-spacing:.02em}
+.contents .credit em{font-style:normal;color:var(--rubric)}
+.theses{list-style:none;counter-reset:t}
+.theses li{counter-increment:t;font-size:34px;line-height:1.2;font-weight:300;letter-spacing:-.01em;padding:22px 0 22px 64px;position:relative;border-bottom:1px solid var(--rule)}
+.theses li::before{content:counter(t,upper-roman)".";position:absolute;left:0;top:30px;font:500 13px/1 "IBM Plex Mono",monospace;color:var(--rubric)}
+.theses li i{font-weight:300}
+.firsts-inline{display:flex;flex-wrap:wrap;gap:10px 28px;margin:6px 0 22px;font-size:30px;font-weight:300;font-style:italic}
+.firsts-inline span{white-space:nowrap;display:inline-flex;align-items:center;gap:10px}
+.firsts-inline svg{width:16px;height:22px}
+.saryo{text-decoration:none;border-bottom:1.5px solid var(--rubric)}
+.saryo:hover{color:var(--rubric)}
+.mail{font-size:52px;font-weight:250;letter-spacing:-.02em;text-decoration:none;border-bottom:2px solid var(--rubric);line-height:1.2}
+.mail:hover{color:var(--rubric)}
+.also{margin-top:26px;font-size:19px;color:var(--muted)}
+.also a{color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--rubric)}
+.also a:hover{color:var(--rubric)}
+
+/* the vine in the left margin, grown by scrolling */
+.vine{position:absolute;left:0;width:80px;overflow:visible;pointer-events:none;z-index:0}
+.vine .stem{fill:none;stroke:var(--ink);stroke-width:1.3;stroke-linecap:round;opacity:.55}
+.vine .vl{opacity:0;transform-box:fill-box;transform-origin:50% 100%;transform:scale(.3);transition:opacity .5s ease,transform .5s cubic-bezier(.3,1.5,.5,1)}
+.vine .vl.on{opacity:.8;transform:none}
+
+@media (prefers-reduced-motion:reduce){.grow .ln,.grow .leafg,.grow .fruitg,.grow .ftag,.grow .key{animation:none;stroke-dashoffset:0}.fruit:hover .swing,.fruit .swing{animation:none}}
+@media (max-width:900px){
+  body{font-size:19px}
+  .page{padding:24px 22px 96px}
+  .top nav{display:none}
+  .hero{grid-template-columns:1fr}
+  .hero-text{padding:64px 0 8px}
+  .wordmark{font-size:96px}
+  .tree-wrap{margin-top:8px}
+  .key{position:static;width:auto;margin:0 0 24px}
+  .key ul{display:flex;flex-wrap:wrap;gap:0 18px}
+  .key{margin:24px 0 32px}
+  .ftag{font-size:11px}
+  .row{grid-template-columns:1fr}
+  .note{margin:0 0 24px;border-top:0;border-left:2px solid var(--rubric);padding:2px 0 2px 14px}
+  .body{padding-top:56px}
+    .contents .wt{white-space:normal;font-size:24px;line-height:1.2}
+    .mail{font-size:30px}
+    .vine{display:none}
+}
+</style>
+</head>
+<body>
+<div class="page" id="page">
+  <header class="top">
+    <span>akshasrivastava.com</span>
+    <nav>
+      <a href="#work"><span>I</span>Work</a>
+      <a href="#beliefs"><span>II</span>Beliefs</a>
+      <a href="#off-the-roadmap"><span>III</span>Off the roadmap</a>
+      <a href="#write"><span>IV</span>Write to me</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <h1 class="wordmark">Aksha<span>.</span></h1>
+      <p class="hello">I’m Aksha Srivastava. I spend my days closing the gap between what AI can do and what people need. I’m an optimist, and I grow products, culture and plants.</p>
+    </div>
+
+    <div class="tree-wrap" id="treewrap">
+      <div class="tree-art" id="treeart">
+      <span class="leaftip" id="leaftip" aria-hidden="true"><b>A first, 2026</b><span class="n"></span></span>
+
+      <svg class="tree" id="tree" viewBox="0 0 760 720" role="img" aria-labelledby="treeTitle">
+        <title id="treeTitle">An ink drawing of a tree. Three red fruits lead to product work, what I believe and off the roadmap. Four green leaves mark this year’s firsts and show their names on hover.</title>
+        <defs>
+          <g id="leaf"><path class="lf" d="M0 0 C9 -10 11 -28 0 -42 C-11 -28 -9 -10 0 0 Z"/><path class="rib" d="M0 -4 C1.2 -15 1.2 -26 0 -35"/></g>
+        </defs>
+
+        <g class="branches">
+          <path class="ln trunk" pathLength="1" style="--d:0s" d="M236 720 C262 650 272 560 266 482 C262 432 238 392 192 352 C152 318 112 302 62 298"/>
+          <path class="ln trunk" pathLength="1" style="--d:.05s" d="M334 720 C308 650 300 572 306 492 C312 432 358 392 430 372 C500 352 566 336 644 300"/>
+          <path class="ln" pathLength="1" style="--d:.55s" d="M284 472 C272 402 232 302 172 204 C152 172 128 144 100 122"/>
+          <path class="ln" pathLength="1" style="--d:.65s" d="M300 452 C332 382 382 302 452 232 C482 202 512 182 542 172"/>
+          <path class="ln" pathLength="1" style="--d:.6s" d="M292 432 C298 362 302 262 292 152 C288 112 282 82 278 52"/>
+          <path class="ln twig" pathLength="1" style="--d:1.1s" d="M234 320 C252 298 262 270 266 240"/>
+          <path class="ln twig" pathLength="1" style="--d:1.1s" d="M128 312 C110 290 96 268 84 242"/>
+          <path class="ln twig" pathLength="1" style="--d:1.2s" d="M298 320 C314 306 326 290 332 270"/>
+          <path class="ln twig" pathLength="1" style="--d:1.25s" d="M452 232 C468 220 476 204 480 184"/>
+        </g>
+
+        <g class="leaves">
+          <g class="leafg" style="--d:1.55s"><g class="leafin new" data-name="Kalaripayattu" tabindex="0" role="img" aria-label="Kalaripayattu, a first in 2026"><use href="#leaf" transform="translate(100 122) rotate(-50)"/></g></g>
+          <g class="leafg" style="--d:1.6s"><g class="leafin"><use href="#leaf" transform="translate(139 159) rotate(-95)"/></g></g>
+          <g class="leafg" style="--d:1.7s"><g class="leafin"><use href="#leaf" transform="translate(266 240) rotate(15)"/></g></g>
+          <g class="leafg" style="--d:1.65s"><g class="leafin"><use href="#leaf" transform="translate(62 298) rotate(-110)"/></g></g>
+          <g class="leafg" style="--d:1.75s"><g class="leafin"><use href="#leaf" transform="translate(84 242) rotate(-30)"/></g></g>
+          <g class="leafg" style="--d:1.8s"><g class="leafin"><use href="#leaf" transform="translate(162 330) rotate(192)"/></g></g>
+          <g class="leafg" style="--d:1.9s"><g class="leafin new" data-name="Mount Fuji" tabindex="0" role="img" aria-label="Mount Fuji, a first in 2026"><use href="#leaf" transform="translate(278 52) rotate(2)"/></g></g>
+          <g class="leafg" style="--d:1.85s"><g class="leafin"><use href="#leaf" transform="translate(285 98) rotate(48)"/></g></g>
+          <g class="leafg" style="--d:1.8s"><g class="leafin"><use href="#leaf" transform="translate(298 248) rotate(-55)"/></g></g>
+          <g class="leafg" style="--d:1.9s"><g class="leafin"><use href="#leaf" transform="translate(332 270) rotate(35)"/></g></g>
+          <g class="leafg" style="--d:2s"><g class="leafin new" data-name="Snowboarding" tabindex="0" role="img" aria-label="Snowboarding, a first in 2026"><use href="#leaf" transform="translate(542 172) rotate(68)"/></g></g>
+          <g class="leafg" style="--d:1.95s"><g class="leafin new" data-name="Glass blowing" tabindex="0" role="img" aria-label="Glass blowing, a first in 2026"><use href="#leaf" transform="translate(480 184) rotate(18)"/></g></g>
+          <g class="leafg" style="--d:1.75s"><g class="leafin"><use href="#leaf" transform="translate(347 364) rotate(132)"/></g></g>
+          <g class="leafg" style="--d:2.05s"><g class="leafin"><use href="#leaf" transform="translate(644 300) rotate(76)"/></g></g>
+          <g class="leafg" style="--d:2s"><g class="leafin"><use href="#leaf" transform="translate(588 324) rotate(25)"/></g></g>
+          <g class="leafg" style="--d:1.85s"><g class="leafin"><use href="#leaf" transform="translate(472 360) rotate(170)"/></g></g>
+        </g>
+
+        <a class="fruit" href="#work" data-f="f1" tabindex="-1" aria-hidden="true">
+          <g class="fruitg" style="--d:2.35s"><g class="swing">
+            <path class="ln twig" d="M189 233 L189 249"/>
+            <circle class="fr" cx="189" cy="267" r="19"/>
+            <path class="shine" d="M178 262 C178.5 256 182 252 187 251"/>
+          </g></g>
+        </a>
+        <a class="fruit" href="#beliefs" data-f="f2" tabindex="-1" aria-hidden="true">
+          <g class="fruitg" style="--d:2.5s"><g class="swing">
+            <path class="ln twig" d="M412 275 L412 291"/>
+            <circle class="fr" cx="412" cy="309" r="19"/>
+            <path class="shine" d="M401 304 C401.5 298 405 294 410 293"/>
+          </g></g>
+        </a>
+        <a class="fruit" href="#off-the-roadmap" data-f="f3" tabindex="-1" aria-hidden="true">
+          <g class="fruitg" style="--d:2.65s"><g class="swing">
+            <path class="ln twig" d="M534 342 L534 358"/>
+            <circle class="fr" cx="534" cy="376" r="19"/>
+            <path class="shine" d="M523 371 C523.5 365 527 361 532 360"/>
+          </g></g>
+        </a>
+      </svg>
+
+      <span class="ftag" data-f="f1" aria-hidden="true" style="left:28.2%;top:33.8%;--d:2.7s">a</span>
+      <span class="ftag" data-f="f2" aria-hidden="true" style="left:57.6%;top:39.6%;--d:2.85s">b</span>
+      <span class="ftag" data-f="f3" aria-hidden="true" style="left:73.6%;top:48.9%;--d:3s">c</span>
+      </div>
+
+      <aside class="key" aria-label="Sections">
+        <ul>
+          <li><a data-f="f1" href="#work"><b>a.</b>Product work</a></li>
+          <li><a data-f="f2" href="#beliefs"><b>b.</b>What I believe</a></li>
+          <li><a data-f="f3" href="#off-the-roadmap"><b>c.</b>Off the roadmap</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <svg class="vine" id="vine" aria-hidden="true"></svg>
+
+  <section class="body">
+    <div class="row">
+      <p class="dropcap">I build AI products for engineers, which means my users are the most skeptical people in any building.<sup>1</sup> I have spent over a decade in technology and ML, and I was an engineer before I was a PM: machine-learning research first, then software at Amazon and production ML at Safran Aerospace.<sup>2</sup> Today I am a Senior Product Manager at Woven by Toyota, where my team builds Rover, our AI agent, and the MCP servers, APIs and integrations that let any agent reach enterprise context and act on it.</p>
+      <aside class="note"><b>1</b>They will find the edge case. They will screenshot it. They will be right.<br><br><b>2</b>As an engineer I changed code. As a PM I change minds, and minds take longer to compile.</aside>
+    </div>
+    <div class="row">
+      <p>I believe culture eats strategy for breakfast.<sup>3</sup> Give a team a goal it cares about and room to chase it, and my job becomes clearing the path: making the hard calls early, steering when we drift and keeping it safe to fail.</p>
+      <aside class="note"><b>3</b>Though my team’s culture mostly eats cookies and sings karaoke.</aside>
+    </div>
+    <div class="row">
+      <p>Outside work, I like to garden. Plants, unlike roadmaps, are honest about timelines.</p>
+    </div>
+  </section>
+
+  <h2 id="work"><span class="dot" aria-hidden="true"></span>I · Product work</h2>
+  <div class="row">
+    <div>
+      <p class="work-lede">Some of the things I have found most fulfilling to build.<sup>4</sup></p>
+      <ol class="contents">
+        <li class="group">At Woven by Toyota</li>
+        <li><span class="num">i.</span><div>
+          <div class="line"><span class="wt">Rover</span></div>
+          <p class="what">Enterprise search that grew into an AI agent, with permission-aware retrieval, tool orchestration and MCP connections. Nobody is required to use it.</p>
+        </div></li>
+        <li><span class="num">ii.</span><div>
+          <div class="line"><span class="wt">MCP server and APIs</span></div>
+          <p class="what">Lets AI agents work in GitHub, Jira, Confluence and SharePoint, minus the riskiest actions.</p>
+        </div></li>
+        <li><span class="num">iii.</span><div>
+          <div class="line"><span class="wt">AI Gateway</span></div>
+          <p class="what">One control plane for every model, handling routing, access and cost for every team.</p>
+        </div></li>
+        <li><span class="num">iv.</span><div>
+          <div class="line"><span class="wt">AI platform primitives</span></div>
+          <p class="what">MCP, RAG and workflow components that teams plug in instead of building their own.</p>
+        </div></li>
+        <li class="group">Before that</li>
+        <li><span class="num">v.</span><div>
+          <div class="line"><span class="wt">A skills management platform, from zero</span></div>
+          <p class="what">Built for Toyota group companies and taken from prototype to production.</p>
+          <p class="credit"><em>As</em> founding product and engineering lead · Toyota Research Institute Advanced Development</p>
+        </div></li>
+        <li><span class="num">vi.</span><div>
+          <div class="line"><span class="wt">Aircraft concessions, automated</span></div>
+          <p class="what">Production ML for approving deviations on aircraft parts. Won the Safran Global Innovathon.</p>
+          <p class="credit"><em>As</em> machine-learning engineer · Safran Aerospace</p>
+        </div></li>
+      </ol>
+    </div>
+    <aside class="note"><b>4</b>Fueled by yerba mate, passion and excellent engineers.</aside>
+  </div>
+
+  <h2 id="beliefs"><span class="dot" aria-hidden="true"></span>II · What I believe</h2>
+  <div class="row">
+    <ol class="theses">
+      <li>Give people a stake and you won’t need to give them orders.</li>
+      <li>The people you work with matter more than the roadmap.</li>
+      <li>Hold the goal tight and the plan loose.</li>
+      <li>Be a beginner at something every year. <i>It keeps you kind to beginners.</i></li>
+    </ol>
+  </div>
+
+  <h2 id="off-the-roadmap">III · Off the roadmap</h2>
+  <section>
+    <div class="row">
+      <div>
+        <p style="margin-bottom:1.05em">I like doing things I have never done before, and when I am not doing those, I am reading. This year, for the first time:<sup>5</sup></p>
+        <p class="firsts-inline">
+          <span><svg viewBox="-8 -44 16 46" aria-hidden="true"><use href="#leaf" style="--leaf-fill:var(--sage)"/></svg>Kalaripayattu</span>
+          <span><svg viewBox="-8 -44 16 46" aria-hidden="true"><use href="#leaf" style="--leaf-fill:var(--sage)"/></svg>snowboarding</span>
+          <span><svg viewBox="-8 -44 16 46" aria-hidden="true"><use href="#leaf" style="--leaf-fill:var(--sage)"/></svg>glass blowing</span>
+          <span><svg viewBox="-8 -44 16 46" aria-hidden="true"><use href="#leaf" style="--leaf-fill:var(--sage)"/></svg>Mount Fuji</span>
+        </p>
+      </div>
+      <aside class="note"><b>5</b>The ego boost from summiting Fuji was offset by the humbling experience of snowboarding.</aside>
+    </div>
+    <div class="row">
+      <p>And I make tea. <a class="saryo" href="https://saryoaksha.com" target="_blank" rel="noopener"><span class="brand">SARYŌ AKSHA</span></a> is my Ayurvedic tea atelier.<sup>6</sup></p>
+      <aside class="note"><b>6</b>The only product I have shipped that you can drink.</aside>
+    </div>
+  </section>
+
+  <h2 id="write">IV · Write to me</h2>
+  <div class="row">
+    <div>
+      <p style="margin-bottom:28px">I like letters, long or short.<sup>7</sup></p>
+      <a class="mail" href="mailto:hello@akshasrivastava.com">hello@akshasrivastava.com</a>
+      <p class="also">Also on <a href="https://www.linkedin.com/in/akshasrivastava" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a></p>
+    </div>
+    <aside class="note"><b>7</b>I usually reply within a week, sooner if you recommend a book.</aside>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const wrap = document.getElementById("treewrap");
+  if(!reduce) wrap.classList.add("grow");
+
+  // fruit and label share a hover state
+  document.querySelectorAll("[data-f]").forEach(el=>{
+    const f = el.dataset.f;
+    const on = v => document.querySelectorAll('[data-f="'+f+'"]').forEach(x=>x.classList.toggle("on",v));
+    el.addEventListener("mouseenter",()=>on(true));
+    el.addEventListener("mouseleave",()=>on(false));
+    el.addEventListener("focus",()=>on(true));
+    el.addEventListener("blur",()=>on(false));
+  });
+
+  // green leaves name this year's firsts on hover, focus or tap
+  const tip = document.getElementById("leaftip"), tipName = tip.querySelector(".n");
+  let current = null;
+  function showLeaf(leaf){
+    if(current && current !== leaf) hideLeaf();
+    const w = document.getElementById("treeart").getBoundingClientRect(), r = leaf.getBoundingClientRect();
+    tipName.textContent = leaf.dataset.name;
+    const side = r.top - document.querySelector(".top").getBoundingClientRect().bottom < 80;
+    tip.classList.toggle("side", side);
+    tip.style.left = (side ? r.right - w.left : r.left - w.left + r.width/2) + "px";
+    tip.style.top = (side ? r.top - w.top + r.height/2 : r.top - w.top) + "px";
+    tip.classList.add("show"); leaf.classList.add("hl"); current = leaf;
+  }
+  function hideLeaf(){ if(!current) return; tip.classList.remove("show"); current.classList.remove("hl"); current = null; }
+  document.querySelectorAll(".leafin.new").forEach(leaf=>{
+    leaf.addEventListener("pointerenter", e=>{ if(e.pointerType === "mouse") showLeaf(leaf); });
+    leaf.addEventListener("pointerleave", e=>{ if(e.pointerType === "mouse") hideLeaf(); });
+    leaf.addEventListener("click", e=>{ e.stopPropagation(); if(e.pointerType === "mouse") return; current === leaf ? hideLeaf() : showLeaf(leaf); });
+    leaf.addEventListener("focus", ()=>showLeaf(leaf));
+    leaf.addEventListener("blur", hideLeaf);
+  });
+  document.addEventListener("click", hideLeaf);
+
+  // the vine grows down the left margin as you read
+  const vine = document.getElementById("vine"), page = document.getElementById("page"), hero = document.getElementById("hero");
+  const NS = "http://www.w3.org/2000/svg";
+  let leaves = [], stem, top0, H;
+  function build(){
+    vine.innerHTML = "";
+    top0 = hero.offsetTop + hero.offsetHeight;
+    H = page.offsetHeight - top0 - 140;
+    // stem sits 80px left of the text column
+    vine.style.left = (parseFloat(getComputedStyle(page).paddingLeft) - 120) + "px";
+    vine.style.top = top0 + "px";
+    vine.style.height = H + "px";
+    vine.setAttribute("viewBox","0 0 80 "+H);
+    const step = 110;
+    let d = "M40 0 Q50 "+(step/2)+" 40 "+step;
+    for(let y=step; y<H; y+=step) d += " T40 "+(y+step);
+    stem = document.createElementNS(NS,"path");
+    stem.setAttribute("class","stem"); stem.setAttribute("d",d); stem.setAttribute("pathLength","1");
+    stem.style.strokeDasharray = 1; vine.appendChild(stem);
+    leaves = [];
+    let side = 1;
+    for(let y=160; y<H-40; y+=230 + (y%3)*30){
+      const g = document.createElementNS(NS,"g"); g.setAttribute("class","vl");
+      const u = document.createElementNS(NS,"use"); u.setAttribute("href","#leaf");
+      u.setAttribute("transform","translate(40 "+y+") rotate("+(side*58)+") scale(.7)");
+      g.appendChild(u); vine.appendChild(g); leaves.push({g,y}); side = -side;
+    }
+    tick();
+  }
+  function tick(){
+    const reach = Math.max(0, window.scrollY + innerHeight*0.85 - top0);
+    const p = reduce ? 1 : Math.min(1, reach / H);
+    stem.style.strokeDashoffset = 1 - p;
+    leaves.forEach(l=>l.g.classList.toggle("on", l.y < p*H));
+  }
+  addEventListener("scroll", tick, {passive:true});
+  addEventListener("resize", build);
+  document.fonts.ready.then(build);
+})();
 </script>
-<meta charSet="utf-8"/><meta http-equiv="x-ua-compatible" content="ie=edge"/><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/><meta name="generator" content="Gatsby 2.18.22"/><title data-react-helmet="true">Aksha Srivastava</title><meta data-react-helmet="true" name="description" content="Aksha Srivastava: AI researcher, Data Scientist,  Developer, Machine Learning "/><style data-styled="" data-styled-version="5.0.0">.jUIsen svg{position:absolute;top:0px;bottom:0px;right:0px;left:0px;height:100%;width:100%;z-index:1;}
-data-styled.g3[id="styled-components__TextureWrapper-sc-17n01i-2"]{content:"jUIsen,"}
-.eOmfXi{-webkit-flex:1;-ms-flex:1;flex:1;display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;position:relative;}
-@media screen and (max-width:600px){.eOmfXi{padding:10px 10px 10px 10px;}}
-@media screen and (min-width:601px) and (max-width:1200px){.eOmfXi{padding:20px 80px 20px 80px;min-height:100vh;}}
-@media screen and (min-width:1201px){.eOmfXi{padding:40px 120px 40px 120px;min-height:100vh;}}
-.eOmfXi:last-of-type .section-icon:after{display:none;}
-.eOmfXi.section-intro{-webkit-perspective:1000px;-moz-perspective:1000px;-ms-perspective:1000px;perspective:1000px;}
-@media screen and (max-width:600px){.eOmfXi.section-intro{padding-top:80px;}}
-data-styled.g4[id="styled-components__SectionBlock-sc-17n01i-3"]{content:"eOmfXi,"}
-.dPJFvC{position:relative;z-index:10;background:#ffffff;box-shadow:8px 8px rgba(0,0,0,0.15);border-left:40px solid #eee;}
-@media screen and (max-width:600px){.dPJFvC{padding:20px 20px;}}
-@media screen and (min-width:601px) and (max-width:1200px){.dPJFvC{padding:40px 80px;}}
-@media screen and (min-width:1201px){.dPJFvC{padding:40px 80px;}}
-.dPJFvC.section-intro-contents{border:none;}
-@media screen and (max-width:600px){.dPJFvC.section-intro-contents{padding:80px 20px 20px 20px;}}
-@media screen and (min-width:601px) and (max-width:1200px){.dPJFvC.section-intro-contents{padding:80px 40px 40px 40px;}}
-@media screen and (min-width:1201px){.dPJFvC.section-intro-contents{padding:80px 80px;}}
-data-styled.g5[id="styled-components__SectionContents-sc-17n01i-4"]{content:"dPJFvC,"}
-.bCOPOM{-webkit-box-pack:justify;-webkit-justify-content:space-between;-ms-flex-pack:justify;justify-content:space-between;-webkit-align-items:flex-start;-webkit-box-align:flex-start;-ms-flex-align:flex-start;align-items:flex-start;}
-@media screen and (min-width:601px) and (max-width:1200px){.bCOPOM{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;}}
-@media screen and (min-width:1201px){.bCOPOM{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;}}
-data-styled.g6[id="styled-components__SectionTop-sc-17n01i-5"]{content:"bCOPOM,"}
-.botsxC{line-height:1;margin-bottom:10px;}
-@media screen and (max-width:600px){.botsxC{font-size:1.7em;}}
-@media screen and (min-width:601px) and (max-width:1200px){.botsxC{font-size:1.7em;}}
-@media screen and (min-width:1201px){.botsxC{font-size:4em;}}
-data-styled.g9[id="styled-components__SectionTitle-sc-17n01i-8"]{content:"botsxC,"}
-@media screen and (max-width:600px){.fTahF{font-size:1em;}}
-@media screen and (min-width:601px) and (max-width:1200px){.fTahF{font-size:1em;}}
-@media screen and (min-width:1201px){.fTahF{font-size:1.3em;}}
-.fTahF p+p{margin-top:20px;}
-data-styled.g10[id="styled-components__SectionDescription-sc-17n01i-9"]{content:"fTahF,"}
-.gbYWnM{position:absolute;top:0px;left:50%;margin-top:-60px;margin-left:-60px;opacity:0;-webkit-animation:dGnPNl 40ms 70ms cubic-bezier(0.215,0.610,0.355,1.000) 1;animation:dGnPNl 40ms 70ms cubic-bezier(0.215,0.610,0.355,1.000) 1;-webkit-animation-fill-mode:forwards;animation-fill-mode:forwards;z-index:120;}
-.gbYWnM span{display:none;}
-data-styled.g11[id="styled-components__LogoBlock-sc-17n01i-10"]{content:"gbYWnM,"}
-.iOpkYN{position:relative;width:0px;height:0px;background:#ffc0cc;padding:20px;border-radius:100%;margin:0;}
-.iOpkYN path{fill:white;}
-data-styled.g12[id="styled-components__LogoImage-sc-17n01i-11"]{content:"iOpkYN,"}
-.ejTHvC{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;position:absolute;left:-60px;top:35px;-webkit-box-pack:center;-webkit-justify-content:center;-ms-flex-pack:center;justify-content:center;opacity:0%;}
-@media screen and (max-width:600px){.ejTHvC{display:none;}}
-data-styled.g13[id="styled-components__IconBlock-sc-17n01i-12"]{content:"ejTHvC,"}
-.btNyXs{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;-ms-flex-pack:center;justify-content:center;position:relative;z-index:110;border-radius:100%;border:4px solid #282B2E;width:80px;height:80px;font-size:1.7em;color:#282B2E;background:#00ccff;border-color:#00ccff;}
-.btNyXs span{display:block;}
-.btNyXs svg{display:block;height:40px;width:40px;}
-.btNyXs svg path,.btNyXs svg polygon,.btNyXs svg polyline,.btNyXs svg rect,.btNyXs svg line{fill:#282B2E;stroke:#282B2E;fill:#ffffff;stroke:#ffffff;fill:transparent;}
-data-styled.g14[id="styled-components__Icon-sc-17n01i-13"]{content:"btNyXs,"}
-.eEjOLw{position:relative;}
-data-styled.g15[id="styled-components__AboutWrapper-sc-17n01i-14"]{content:"eEjOLw,"}
-.WFzFQ{-webkit-transform-origin:top;-ms-transform-origin:top;transform-origin:top;-webkit-perspective:500px;-moz-perspective:500px;-ms-perspective:500px;perspective:500px;opacity:0;-webkit-transform:rotateX(-80deg);-ms-transform:rotateX(-80deg);transform:rotateX(-80deg);-webkit-animation:hHiIRY 300ms 900ms cubic-bezier(0.215,0.610,0.355,1.000) 1;animation:hHiIRY 300ms 900ms cubic-bezier(0.215,0.610,0.355,1.000) 1;-webkit-animation-fill-mode:forwards;animation-fill-mode:forwards;position:relative;z-index:10;background:#ffffff;box-shadow:8px 8px rgba(0,0,0,0.15);}
-@media screen and (max-width:600px){.WFzFQ{padding:80px 20px 20px 20px;}}
-@media screen and (min-width:601px) and (max-width:1200px){.WFzFQ{padding:80px 40px 40px 40px;}}
-@media screen and (min-width:1201px){.WFzFQ{padding:80px 80px;}}
-data-styled.g16[id="styled-components__AboutContents-sc-17n01i-15"]{content:"WFzFQ,"}
-.iTIWOF{margin-bottom:40px;}
-@media screen and (max-width:600px){.iTIWOF{font-size:1em;}}
-@media screen and (min-width:601px) and (max-width:1200px){.iTIWOF{font-size:1.7em;}}
-@media screen and (min-width:1201px){.iTIWOF{font-size:1.7em;}}
-.iTIWOF p{margin-bottom:40px;}
-data-styled.g17[id="styled-components__AboutDescription-sc-17n01i-16"]{content:"iTIWOF,"}
-.OuKWF{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-box-pack:center;-webkit-justify-content:center;-ms-flex-pack:center;justify-content:center;-webkit-align-items:center;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;}
-@media screen and (max-width:600px){.OuKWF{padding:0 20px;}}
-data-styled.g20[id="styled-components__SocialLinks-sc-17n01i-19"]{content:"OuKWF,"}
-.iBWhmR{height:40px;width:40px;background:#282B2E;border-radius:100%;padding:2px;margin:0 10px;-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);-webkit-animation:dohBXB 300ms 1300ms cubic-bezier(0.215,0.610,0.355,1.000) 1;animation:dohBXB 300ms 1300ms cubic-bezier(0.215,0.610,0.355,1.000) 1;-webkit-animation-fill-mode:forwards;animation-fill-mode:forwards;}
-.iBWhmR path{fill:white;}
-.iBWhmR:hover{background:#00ccff;}
-.iBWhmR:nth-child(3),.iBWhmR:nth-child(5){-webkit-animation-delay:1400ms;animation-delay:1400ms;}
-.iBWhmR:nth-child(2),.iBWhmR:nth-child(6){-webkit-animation-delay:1500ms;animation-delay:1500ms;}
-data-styled.g21[id="styled-components__SocialIcon-sc-17n01i-20"]{content:"iBWhmR,"}
-.gCpAHP{display:block;height:1px;border-bottom:1px dotted #282B2E;-webkit-flex:1;-ms-flex:1;flex:1;-webkit-transform:scaleX(0);-ms-transform:scaleX(0);transform:scaleX(0);-webkit-animation:eVctFt 100ms 1600ms cubic-bezier(0.215,0.610,0.355,1.000) 1;animation:eVctFt 100ms 1600ms cubic-bezier(0.215,0.610,0.355,1.000) 1;-webkit-animation-fill-mode:forwards;animation-fill-mode:forwards;}
-@media screen and (max-width:600px){.gCpAHP{display:none;}}
-.gCpAHP:first-of-type{margin-right:10px;-webkit-transform-origin:top right;-ms-transform-origin:top right;transform-origin:top right;}
-.gCpAHP:last-of-type{margin-left:10px;-webkit-transform-origin:top left;-ms-transform-origin:top left;transform-origin:top left;}
-data-styled.g22[id="styled-components__SocialLinksPlaceholder-sc-17n01i-21"]{content:"gCpAHP,"}
-.gqhwXR{display:-webkit-box;display:-webkit-flex;display:-ms-flexbox;display:flex;-webkit-flex-wrap:wrap;-ms-flex-wrap:wrap;flex-wrap:wrap;}
-@media screen and (min-width:1201px){.gqhwXR > div{width:calc( ( 100% - 80px ) / 2 );}.gqhwXR > div:nth-child(2n){margin-left:80px;}}
-data-styled.g23[id="styled-components__Items-sc-17n01i-22"]{content:"gqhwXR,"}
-.kIyzHu{margin-top:40px;}
-data-styled.g24[id="styled-components__ItemBlock-sc-17n01i-23"]{content:"kIyzHu,"}
-.hKHcaW{font-size:1.3em;margin-bottom:10px;}
-data-styled.g25[id="styled-components__ItemTitle-sc-17n01i-24"]{content:"hKHcaW,"}
-.hpwRMl{font-size:1em;}
-.hpwRMl p{margin-bottom:20px;}
-.hpwRMl p:last-of-type{margin-bottom:0;}
-data-styled.g26[id="styled-components__ItemDescription-sc-17n01i-25"]{content:"hpwRMl,"}
-.fbtyhc{color:#BBC0C6;font-weight:normal;}
-data-styled.g27[id="styled-components__ItemDate-sc-17n01i-26"]{content:"fbtyhc,"}
-.dOQXpy{text-align:center;background:#282B2E;color:#ffffff;font-size:0.85em;}
-@media screen and (max-width:600px){.dOQXpy{padding:8px 8px 8px 8px;}}
-@media screen and (min-width:601px) and (max-width:1200px){.dOQXpy{padding:20px;}}
-@media screen and (min-width:1201px){.dOQXpy{padding:20px;}}
-data-styled.g28[id="styled-components__FooterContainer-sc-17n01i-27"]{content:"dOQXpy,"}
-@import url('https://fonts.googleapis.com/css?family=Space+Mono:400,700');
-*,*:before,*:after{box-sizing:border-box;}
-body{font-family:"Lucida Console",monospace,sans-serif;font-variant-ligatures:no-common-ligatures padding:0;margin:0;color:#282B2E;}
-h1,h2,h3,h4,h5,h6{margin:0 0 40px 0;line-height:1.3;}
-p{margin:0;line-height:1.6;}
-a{color:#00ccff;-webkit-text-decoration:none;text-decoration:none;font-weight:bold;}
-a:hover{color:#00ccff;-webkit-text-decoration:underline;text-decoration:underline;}
-data-styled.g29[id="sc-global-gLZsYm1"]{content:"sc-global-gLZsYm1,"}
-@-webkit-keyframes dGnPNl{from{opacity:0;}to{opacity:1;}}
-@keyframes dGnPNl{from{opacity:0;}to{opacity:1;}}
-data-styled.g30[id="sc-keyframes-dGnPNl"]{content:"dGnPNl,"}
-@-webkit-keyframes hHiIRY{from{opacity:80;-webkit-transform:skewY(50deg);-ms-transform:skewY(50deg);transform:skewY(50deg);}to{opacity:1;-webkit-transform:skewY(0);-ms-transform:skewY(0);transform:skewY(0);}}
-@keyframes hHiIRY{from{opacity:80;-webkit-transform:skewY(50deg);-ms-transform:skewY(50deg);transform:skewY(50deg);}to{opacity:1;-webkit-transform:skewY(0);-ms-transform:skewY(0);transform:skewY(0);}}
-data-styled.g31[id="sc-keyframes-hHiIRY"]{content:"hHiIRY,"}
-@-webkit-keyframes eVctFt{from{-webkit-transform:scaleX(0);-ms-transform:scaleX(0);transform:scaleX(0);}to{-webkit-transform:scaleX(1);-ms-transform:scaleX(1);transform:scaleX(1);}}
-@keyframes eVctFt{from{-webkit-transform:scaleX(0);-ms-transform:scaleX(0);transform:scaleX(0);}to{-webkit-transform:scaleX(1);-ms-transform:scaleX(1);transform:scaleX(1);}}
-data-styled.g32[id="sc-keyframes-eVctFt"]{content:"eVctFt,"}
-@-webkit-keyframes dohBXB{from{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}to{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}
-@keyframes dohBXB{from{-webkit-transform:scale(0);-ms-transform:scale(0);transform:scale(0);}to{-webkit-transform:scale(1);-ms-transform:scale(1);transform:scale(1);}}
-data-styled.g33[id="sc-keyframes-dohBXB"]{content:"dohBXB,"}
-</style></head><body><div id="___gatsby"><div style="outline:none" tabindex="-1" role="group" id="gatsby-focus-wrapper"><div><section id="section-0" class="styled-components__SectionBlock-sc-17n01i-3 eOmfXi section-intro" style="background-color:pink"><div class="styled-components__TextureWrapper-sc-17n01i-2 jUIsen"><svg><defs><pattern id="aksiu" patternUnits="userSpaceOnUse" width="0" height="0"><path d="M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0" fill="transparent" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-linecap="square" shape-rendering="auto"></path></pattern></defs><rect style="fill:url(#aksiu)" x="0" y="0" height="3000" width="3000"></rect></svg></div><div class="styled-components__AboutWrapper-sc-17n01i-14 eEjOLw"><div class="styled-components__LogoBlock-sc-17n01i-10 gbYWnM"><a aria-current="page" class="" href="/"><h1 class="styled-components__LogoImage-sc-17n01i-11 iOpkYN"><img src="images/profile.jpeg" height="150px;" style="border-radius:100%;margin-left: -20px;  margin-top: -40px;" alt="Aksha Srivastavas Picture"></h1><span>Aksha Srivastava</span></a></div><div class="styled-components__AboutContents-sc-17n01i-15 WFzFQ section-intro-contents"><div class="styled-components__AboutDescription-sc-17n01i-16 iTIWOF"><p>Hello!</p>
-<p>I'm <strong>Aksha Srivastava</strong>, a data scientist, developer, and an AI enthusiast.</p>
-<p>You can reach out to me at <a href="mailto:akshanarayan@gmail.com">akshanarayan@gmail.com</a>, download my resume <a href="https://drive.google.com/file/d/1-yUc-3s3Qb7q21F-6OZi2E20A-SfMiM3/view" title="My Resume">here</a>, or just scroll down to know more!</p>
-</div><div class="styled-components__SocialLinks-sc-17n01i-19 OuKWF"><span class="styled-components__SocialLinksPlaceholder-sc-17n01i-21 gCpAHP"></span><div class="styled-components__SocialIcon-sc-17n01i-20 iBWhmR"><a title="LinkedIn" href="https://www.linkedin.com/in/aksha-srivastava/"><svg xmlns="http://www.w3.org/2000/svg" width="27" height="22" style= "margin-top:7px; margin-left:7px;" viewBox="4 1 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a></div><div class="styled-components__SocialIcon-sc-17n01i-20 iBWhmR"><a title="Twitter" href="http://twitter.com/akshanarayan"><svg viewBox="0 0 512 512"><path d="M419.6 168.6c-11.7 5.2-24.2 8.7-37.4 10.2 13.4-8.1 23.8-20.8 28.6-36 -12.6 7.5-26.5 12.9-41.3 15.8 -11.9-12.6-28.8-20.6-47.5-20.6 -42 0-72.9 39.2-63.4 79.9 -54.1-2.7-102.1-28.6-134.2-68 -17 29.2-8.8 67.5 20.1 86.9 -10.7-0.3-20.7-3.3-29.5-8.1 -0.7 30.2 20.9 58.4 52.2 64.6 -9.2 2.5-19.2 3.1-29.4 1.1 8.3 25.9 32.3 44.7 60.8 45.2 -27.4 21.4-61.8 31-96.4 27 28.8 18.5 63 29.2 99.8 29.2 120.8 0 189.1-102.1 185-193.6C399.9 193.1 410.9 181.7 419.6 168.6z"/></svg></a></div><div class="styled-components__SocialIcon-sc-17n01i-20 iBWhmR"><a title="GitHub" href="http://github.com/akshanarayan"><svg viewBox="0 0 512 512"><path d="M256 70.7c-102.6 0-185.9 83.2-185.9 185.9 0 82.1 53.3 151.8 127.1 176.4 9.3 1.7 12.3-4 12.3-8.9V389.4c-51.7 11.3-62.5-21.9-62.5-21.9 -8.4-21.5-20.6-27.2-20.6-27.2 -16.9-11.5 1.3-11.3 1.3-11.3 18.7 1.3 28.5 19.2 28.5 19.2 16.6 28.4 43.5 20.2 54.1 15.4 1.7-12 6.5-20.2 11.8-24.9 -41.3-4.7-84.7-20.6-84.7-91.9 0-20.3 7.3-36.9 19.2-49.9 -1.9-4.7-8.3-23.6 1.8-49.2 0 0 15.6-5 51.1 19.1 14.8-4.1 30.7-6.2 46.5-6.3 15.8 0.1 31.7 2.1 46.6 6.3 35.5-24 51.1-19.1 51.1-19.1 10.1 25.6 3.8 44.5 1.8 49.2 11.9 13 19.1 29.6 19.1 49.9 0 71.4-43.5 87.1-84.9 91.7 6.7 5.8 12.8 17.1 12.8 34.4 0 24.9 0 44.9 0 51 0 4.9 3 10.7 12.4 8.9 73.8-24.6 127-94.3 127-176.4C441.9 153.9 358.6 70.7 256 70.7z"/></svg></a></div><div class="styled-components__SocialIcon-sc-17n01i-20 iBWhmR"><a title="Kaggle" href="https://www.kaggle.com/aksha05"><svg  viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title/><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.358"/></svg></a></div><span class="styled-components__SocialLinksPlaceholder-sc-17n01i-21 gCpAHP"></span></div></div></div></section><section id="section-1" class="styled-components__SectionBlock-sc-17n01i-3 eOmfXi section" style="background-color:#A7E8BD"><div class="styled-components__TextureWrapper-sc-17n01i-2 jUIsen"><svg><defs><pattern id="ccaqs" patternUnits="userSpaceOnUse" width="0" height="0"><path d="M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0" fill="transparent" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-linecap="square" shape-rendering="auto"></path></pattern></defs><rect style="fill:url(#ccaqs)" x="0" y="0" height="3000" width="3000"></rect></svg></div><div class="styled-components__SectionContents-sc-17n01i-4 dPJFvC"><div class="styled-components__IconBlock-sc-17n01i-12 ejTHvC section-icon"><div class="styled-components__Icon-sc-17n01i-13 btNyXs"><span></span></div></div><div class="styled-components__SectionTop-sc-17n01i-5 bCOPOM"><div class="styled-components__SectionHeader-sc-17n01i-6 bgkqtX"><h2 class="styled-components__SectionTitle-sc-17n01i-8 botsxC section-title">Bio</h2><div class="styled-components__SectionDescription-sc-17n01i-9 fTahF"><p>Answering the &quot;Who <strong>Are</strong> You?&quot; question without being existential</p>
-</div></div></div><div class="styled-components__Items-sc-17n01i-22 gqhwXR"><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>I am a Machine Learning Engineer, working at Safran Aerospace, one of the coolest aerospace companies in the world.  After finishing my Bachelor's in Computer Science and Engineering, I briefly worked at Amazon in a Data Engineering team,  and have since spent my life in the tech industry getting introduced to extremely interesting &amp; impressive tech,  projects and people.</p>
-<p>This website aims to document part of this journey.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>Apart from artificial intelligence I'm also interested in tech ethics, behavioural economics, anime,  and a bunch of cool things coming up in the world like genetic engineering, software development,  and the impact they have on our behaviour, psyche and security.</p>
-<p>Other things I like doing are reading, swimming, baking my cake and eating it too.</p>
-</div></div></div></div></section><section id="section-2" class="styled-components__SectionBlock-sc-17n01i-3 eOmfXi section" style="background-color:#f9e1d4"><div class="styled-components__TextureWrapper-sc-17n01i-2 jUIsen"><svg><defs><pattern id="xogdt" patternUnits="userSpaceOnUse" width="0" height="0"><path d="M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0" fill="transparent" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-linecap="square" shape-rendering="auto"></path></pattern></defs><rect style="fill:url(#xogdt)" x="0" y="0" height="3000" width="3000"></rect></svg></div><div class="styled-components__SectionContents-sc-17n01i-4 dPJFvC"><div class="styled-components__IconBlock-sc-17n01i-12 ejTHvC section-icon"><div class="styled-components__Icon-sc-17n01i-13 btNyXs"><span></span></div></div><div class="styled-components__SectionTop-sc-17n01i-5 bCOPOM"><div class="styled-components__SectionHeader-sc-17n01i-6 bgkqtX"><h2 class="styled-components__SectionTitle-sc-17n01i-8 botsxC section-title">Thoughts and Opinions</h2><div class="styled-components__SectionDescription-sc-17n01i-9 fTahF"><p>Welcome discussions and debates.</p>
-</div></div></div><div class="styled-components__Items-sc-17n01i-22 gqhwXR"><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a href="https://www.safran-engineering.com/media/aksha-srivastava-artificial-intelligence-has-big-role-play-aerospace-domain-20190415">SES Interview</a></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>My interview with Safran which covers the capabilities and possibilities of AI in aerospace.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a href="ai_in_enterprise.html">Introducing AI in Enterprise- A Data Scientist&#x27;s Perspective</a></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>A comprehensive list which details pitfalls you can fall into while introducing AI (or any new technology) in your organization and how to avoid them.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a>Thoughts - AI for Social Good</a></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>--- in progress! ---</p>
-</div></div></div></div></section><section id="section-3" class="styled-components__SectionBlock-sc-17n01i-3 eOmfXi section" style="background-color:#4ECDC4"><div class="styled-components__TextureWrapper-sc-17n01i-2 jUIsen"><svg><defs><pattern id="luxpl" patternUnits="userSpaceOnUse" width="0" height="0"><path d="M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0 M 0 0 l 0 0 l 0 0" fill="transparent" stroke="rgba(0,0,0,0.1)" stroke-width="1" stroke-linecap="square" shape-rendering="auto"></path></pattern></defs><rect style="fill:url(#luxpl)" x="0" y="0" height="3000" width="3000"></rect></svg></div><div class="styled-components__SectionContents-sc-17n01i-4 dPJFvC"><div class="styled-components__IconBlock-sc-17n01i-12 ejTHvC section-icon"><div class="styled-components__Icon-sc-17n01i-13 btNyXs"><span></span></div></div><div class="styled-components__SectionTop-sc-17n01i-5 bCOPOM"><div class="styled-components__SectionHeader-sc-17n01i-6 bgkqtX"><h2 class="styled-components__SectionTitle-sc-17n01i-8 botsxC section-title">Past</h2><div class="styled-components__SectionDescription-sc-17n01i-9 fTahF"><p>Product of my past, but not limited to it!</p>
-</div></div></div><div class="styled-components__Items-sc-17n01i-22 gqhwXR"><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a>Amazon Experience</a><span class="styled-components__ItemDate-sc-17n01i-26 fbtyhc"> <!-- -->2017</span></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>My time in Amazon India was spent in one of their Data Engineering teams in  the Kindle org, we gained a lot of insight into the kind of content people consumed, dynamic pricing and discounts in different marketplaces and handled migration of databases.</p>
-<p>I also developed a Database Management tool to help the data engineers replicate queries across various data clusters.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a href="https://www.sciencepubco.com/index.php/ijet/article/view/12085">Improving Optical Character Recognition Techniques (Research Paper)</a><span class="styled-components__ItemDate-sc-17n01i-26 fbtyhc"> <!-- -->2017</span></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>Implemented various pre-processing algorithms to increase efficiency of the image recognition algorithm of Tesseract and passed it through post-processing algorithms to check for errors before feeding it to a TTS engine.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a href="https://www.facebook.com/NextTechSRM/photos/aksha-joined-the-lab-in-her-2nd-year-and-graduated-this-year-in-may-here-she-can/2062422133814889/">NextTech Lab</a><span class="styled-components__ItemDate-sc-17n01i-26 fbtyhc"> <!-- -->2016</span></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>One of the best AI experiences I've had, I was a part of McCarthy lab which had a lot of other AI fans. We explored making an open domain generative chatbot.</p>
-</div></div><div class="styled-components__ItemBlock-sc-17n01i-23 kIyzHu item"><h3 class="styled-components__ItemTitle-sc-17n01i-24 hKHcaW item-title"><a>Neuro Career Predictor</a><span class="styled-components__ItemDate-sc-17n01i-26 fbtyhc"> <!-- -->2015</span></h3><div class="styled-components__ItemDescription-sc-17n01i-25 hpwRMl item-description"><p>A model that predicts which career path you should take up based on your personality and behavioural traits.</p>
-</div></div></div></div></section><div class="styled-components__FooterContainer-sc-17n01i-27 dOQXpy"><p>✨✨✨</p>
-</div></div></div></div></body></html>
+</body>
+</html>
